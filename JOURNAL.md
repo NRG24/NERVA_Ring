@@ -3,7 +3,7 @@ title: "NERVA Ring (finishing)"
 github: "https://github.com/NRG24/NERVA_Ring"
 description: "NERVA Ring is a smart ring that combines heart-rate tracking with an electrodermal activity sensor to detect nervous system activity. The goal is to help users manage their nervous system and alert them before they experience burnout.\n\nI am a student/athlete who, at one point, did not know how to regulate stress, so I am making this project to help others facing the same issue."
 created_at: "2026-11-19"
-total_time: "33h 30m"
+total_time: "34h 30m"
 ---
 
 # November 19, 2026: Starting point
@@ -202,3 +202,12 @@ I routed the PCB which was one of the hardest things about this project of all t
 ![](https://fabricate.hackclub-assets.com/a57001234ee04b8919173d260c2acfe2bf24f7178e29a972297c75f9e5ff6871/image-png/Screenshot%202026-11-23%20at%209.35.41%E2%80%AFPM.png)
 
 **Total time spent: 8h**
+
+# December 7, 2026: Revisions
+<!-- fabricate:entry 5051 -->
+
+I cleaned up the schematic, put Xs where there were unconnected pins and organized everything into boxes. I rewrote my ReadMe. I exported the .epro and extracted the schematic files out of it, and put it in the repo.
+
+![](https://fabricate.hackclub-assets.com/de78052b3157bb080c988a2eb27fc355609d9c50c3f598d1ad99149bffb79e9d/image-png/Screenshot%202026-12-07%20at%209.30.57%E2%80%AFAM.png)
+
+**Total time spent: 1h**
