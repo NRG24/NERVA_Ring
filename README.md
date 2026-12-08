@@ -18,7 +18,7 @@ Here is how the system works:
 
 | Folder | Contents |
 |--------|----------|
-| `hardware/pcb/v2` | EasyEDA Pro project, Gerbers and 3D STEP of the v2 flex PCB |
+| `hardware/pcb` | All PCB files in one place: v2 EasyEDA Pro project, Gerbers, 3D STEP, and the New_Switch_3 schematic |
 | `hardware/cad` | Ringv7 housing (Fusion 360 source and STEP) |
 | `hardware/BOM.md` | Readable BOM with order totals. `BOM.csv` in the root is the source file |
 | `app` | Flutter companion app, with feature notes in `app/docs` |
