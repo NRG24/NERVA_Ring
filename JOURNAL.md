@@ -3,7 +3,7 @@ title: "NERVA Ring (finishing)"
 github: "https://github.com/NRG24/NERVA_Ring"
 description: "NERVA Ring is a smart ring that combines heart-rate tracking with an electrodermal activity sensor to detect nervous system activity. The goal is to help users manage their nervous system and alert them before they experience burnout.\n\nI am a student/athlete who, at one point, did not know how to regulate stress, so I am making this project to help others facing the same issue."
 created_at: "2026-11-19"
-total_time: "34h 30m"
+total_time: "35h 30m"
 ---
 
 # November 19, 2026: Starting point
@@ -209,5 +209,20 @@ I routed the PCB which was one of the hardest things about this project of all t
 I cleaned up the schematic, put Xs where there were unconnected pins and organized everything into boxes. I rewrote my ReadMe. I exported the .epro and extracted the schematic files out of it, and put it in the repo.
 
 ![](https://fabricate.hackclub-assets.com/de78052b3157bb080c988a2eb27fc355609d9c50c3f598d1ad99149bffb79e9d/image-png/Screenshot%202026-12-07%20at%209.30.57%E2%80%AFAM.png)
+
+**Total time spent: 1h**
+
+# December 8, 2026: Cleaned Schematic and Enhanced ReadMe
+<!-- fabricate:entry 5485 -->
+
+First, I looked at the schematic and found some cosmetic changes I could make better which I did here: 
+![](https://fabricate.hackclub-assets.com/616adccef76ac2a2f33961ab05fdebf026da03a1a9af26d1e206091990d11e1c/image-png/Screenshot%202026-12-08%20at%202.18.43%E2%80%AFPM.png)
+
+Other than that, there are no unconnected wires. Everything is electrically connected to where it needs to go. SWD is given test pads in the layout editor and everything is electrically correct and organized properly into 'pockets'. 
+
+Then, I added subsections into my readme with #'s like:
+What it is, How it works, and Challenges.
+
+This is not another's project; it is entirely mine. This is the final version of the NERVA Ring that involves completely new analog circuits, layout, and RF-engineering.
 
 **Total time spent: 1h**
