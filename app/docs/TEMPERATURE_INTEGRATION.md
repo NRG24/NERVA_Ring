@@ -68,7 +68,7 @@ if (_fingerTemperature > 0) {
 ## Technical Implementation
 
 ### Data Flow
-1. Arduino MAX30102 reads temperature via `particleSensor.readTemperature()`
+1. Ring firmware reads skin temperature (the v1 prototype used the MAX30102's on-die sensor)
 2. Transmitted via BLE in format: `gsrValue,baseline,variability,temperature`
 3. Flutter app parses 4th value and stores in `_temperatureData` list
 4. Real-time updates trigger UI refresh with context-aware insights

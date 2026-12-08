@@ -14,7 +14,15 @@ Here is how the system works:
 <img width="2000" height="2000" alt="nerva_hero_stone_open_black" src="https://github.com/user-attachments/assets/a556542a-b929-48a3-ad54-c9c05df0de08" />
 <img width="1100" height="1100" alt="check_sil" src="https://github.com/user-attachments/assets/cd7ac3a4-5530-4a8b-9adf-f151d6e655aa" />
 
+## Repository layout
 
+| Folder | Contents |
+|--------|----------|
+| `hardware/pcb/v2` | EasyEDA Pro project, Gerbers and 3D STEP of the v2 flex PCB |
+| `hardware/cad` | Ringv7 housing (Fusion 360 source and STEP) |
+| `hardware/BOM.md` | Readable BOM with order totals. `BOM.csv` in the root is the source file |
+| `app` | Flutter companion app, with feature notes in `app/docs` |
+| `scripts` | OpenOCD flash and erase scripts for the Raspberry Pi Debug Probe |
+| `JOURNAL.md` | Build log |
 
-
-
+The v1 prototype (Raytac MDBT42, XIAO nRF52840, MAX30102, the Arduino sketches and the old layout notes) is archived on the [`legacy/v1-mdbt42`](https://github.com/NRG24/NERVA_Ring/tree/legacy/v1-mdbt42) branch.

@@ -1,6 +1,6 @@
 # NERVA Ring v2 - Bill of Materials
 
-> **Source files:** [`NERVA RING-bom.csv`](NERVA%20RING-bom.csv) is the full order for 2 boards, one row per purchase including PCB, assembly and shipping (it totals $249.84 after the $37.00 I'm covering). [`BOM_v2_components.csv`](BOM_v2_components.csv) is the full component breakdown with LCSC part numbers. Prices are from the JLCPCB checkout and LCSC product pages, checked Nov 25, 2026.
+> **Source file:** [`BOM.csv`](../BOM.csv) in the repo root is the full order for 2 boards, one row per purchase including PCB, assembly and shipping, with LCSC part numbers (it totals $249.84 after the $37.00 I'm covering). Prices are from the JLCPCB checkout and LCSC product pages, checked Nov 25, 2026.
 
 ![NERVA Ring v2 BOM](BOM_v2.png)
 

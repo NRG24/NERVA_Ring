@@ -207,7 +207,7 @@ class SettingsTab extends StatelessWidget {
                 builder: (context) => AlertDialog(
                   title: const Text('About'),
                   content: const Text(
-                    'This app monitors your biometric data using a XIAO nRF52840 with MAX30102 sensor and GSR sensor. '
+                    'This app monitors your biometric data from the NERVA Ring: heart rate, HRV, temperature and EDA. '
                     'It provides real-time analysis of your cognitive performance and arousal state.',
                   ),
                   actions: [

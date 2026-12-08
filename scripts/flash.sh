@@ -4,7 +4,7 @@ CFG="$SCRIPT_DIR/rpi_debug_probe.cfg"
 
 if [ $# -eq 0 ]; then
     echo "Usage: ./flash.sh <firmware.hex>"
-    echo "Example: ./flash.sh ../firmware/gsr_heart_ble/build/nrf52832_xxaa.hex"
+    echo "Example: ./flash.sh build/zephyr/zephyr.hex"
     exit 1
 fi
 

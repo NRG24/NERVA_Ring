@@ -247,7 +247,7 @@ class BatteryManager {
 
     final voltage = _currentBattery!.voltage;
 
-    // XIAO nRF52840 uses 3.7V LiPo battery
+    // Single-cell 3.7V LiPo
     // Full: ~4.2V, Empty: ~3.0V
     if (voltage >= 4.1) return 'Excellent';
     if (voltage >= 3.8) return 'Good';
