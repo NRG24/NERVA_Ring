@@ -11,6 +11,17 @@ NERVA Ring is a smart ring tailored to the user's nervous system. It is similar 
 - MOTION: The IMU is a simple LSM6DSVQTR with I2C.
 - HEART RATE: The PPG sensor works by outputting a green LED which reflects differently from the skin when there is a heartbeat. This difference is noticed by the photodiode and is processed and communicated via I2C.
 
+### Design files ------------------------
+| File | What it is |
+|---|---|
+| `hardware/pcb/NERVA_Ring_v2.epro2` | EasyEDA Pro project with the current v2 schematic (open in EasyEDA Pro: File → Open → select the .epro2) |
+| `hardware/pcb/Gerber_NERVA_v2_2026-11-25.zip` | Gerbers for the v2 flex PCB |
+| `hardware/pcb/PCB_3D_NERVA_v2.step` | 3D model of the assembled v2 PCB |
+| `hardware/cad/` | Fusion 360 ring housing (Ringv7) and STEP exports |
+| `BOM.csv` | Bill of materials |
+
+The original v1 prototype (MDBT42 / MAX30102) is archived on the [`legacy/v1-mdbt42`](https://github.com/NRG24/NERVA_Ring/tree/legacy/v1-mdbt42) branch and is not part of this design.
+
 ### Challenges ------------------------
 - Several challenges included:
     - RF-Geometry - I had to design a counterpoise for the integrated antenna on the Bluetooth Module. This required a lot of time and perfectionism.
