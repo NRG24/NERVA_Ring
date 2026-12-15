@@ -14,11 +14,14 @@ NERVA Ring is a smart ring tailored to the user's nervous system. It is similar 
 ### Design files ------------------------
 | File | What it is |
 |---|---|
-| `hardware/pcb/NERVA_Ring_v2.epro2` | EasyEDA Pro project with the current v2 schematic (open in EasyEDA Pro: File → Open → select the .epro2) |
+| `hardware/pcb/NERVA_Ring_v2_schematic.epro2` | EasyEDA Pro file source for the v2 schematic |
+| `hardware/pcb/NERVA_Ring_v2_pcb.epro2` | EasyEDA Pro file source for the v2 PCB layout |
 | `hardware/pcb/Gerber_NERVA_v2_2026-11-25.zip` | Gerbers for the v2 flex PCB |
 | `hardware/pcb/PCB_3D_NERVA_v2.step` | 3D model of the assembled v2 PCB |
 | `hardware/cad/` | Fusion 360 ring housing (Ringv7) and STEP exports |
 | `BOM.csv` | Bill of materials |
+
+EasyEDA Pro 3.x exports file source as `.epro2` (it no longer writes separate `.esch` / `.epcb` files). Open them in EasyEDA Pro with File → Open, or File → Import → EasyEDA (Professional).
 
 The original v1 prototype (MDBT42 / MAX30102) is archived on the [`legacy/v1-mdbt42`](https://github.com/NRG24/NERVA_Ring/tree/legacy/v1-mdbt42) branch and is not part of this design.
 
